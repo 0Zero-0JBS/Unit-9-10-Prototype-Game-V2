@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -176,4 +177,8 @@ public class GameManager : MonoBehaviour
     public void SaveToDisk() => PlayerPrefs.Save();
     public void QuitGame() { PlayTransitionAudio(); Application.Quit(); }
 
+    internal static object GetActiveScene()
+    {
+        throw new NotImplementedException();
+    }
 }

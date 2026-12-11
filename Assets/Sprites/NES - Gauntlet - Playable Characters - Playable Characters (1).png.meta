@@ -1,0 +1,2834 @@
+fileFormatVersion: 2
+guid: 8f693a6fc66e53940a183bc9011913eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7577805401978340623
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_0
+  - first:
+      213: -5804389183451689447
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_1
+  - first:
+      213: -4944408691596083613
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_2
+  - first:
+      213: -3615592414075667585
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_3
+  - first:
+      213: -8752375782234040799
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_4
+  - first:
+      213: -2437286283361424749
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_5
+  - first:
+      213: 7459968966221179706
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_6
+  - first:
+      213: -4600449297206045819
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_7
+  - first:
+      213: 7067319504016190490
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_8
+  - first:
+      213: -2824804677820065989
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_9
+  - first:
+      213: -6879409141854263698
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_10
+  - first:
+      213: -3561825252674246298
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_11
+  - first:
+      213: 7655913954625630313
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_12
+  - first:
+      213: 601128209327378987
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_13
+  - first:
+      213: 3500948197197936673
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_14
+  - first:
+      213: -4963414869399136306
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_15
+  - first:
+      213: -6399001285382741811
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_16
+  - first:
+      213: -7156294869423421181
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_17
+  - first:
+      213: -390519423105107982
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_18
+  - first:
+      213: -2188401602296940073
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_19
+  - first:
+      213: 6198978805985401645
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_20
+  - first:
+      213: 8708905740926547421
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_21
+  - first:
+      213: 1321328830334524025
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_22
+  - first:
+      213: -5060405347969222484
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_23
+  - first:
+      213: 3531675907876162626
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_24
+  - first:
+      213: 8079270474425851084
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_25
+  - first:
+      213: 4386148802230450219
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_26
+  - first:
+      213: -2937843649131013997
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_27
+  - first:
+      213: -5370072359357380348
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_28
+  - first:
+      213: 715002689876542181
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_29
+  - first:
+      213: 1869423207019043423
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_30
+  - first:
+      213: -2239231251399907346
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_31
+  - first:
+      213: 5601586083796422533
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_32
+  - first:
+      213: -9050573744531663731
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_33
+  - first:
+      213: -4521678393380080257
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_34
+  - first:
+      213: -7989962316342195470
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_35
+  - first:
+      213: -5876110855747984252
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_36
+  - first:
+      213: 3638003809815358814
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_37
+  - first:
+      213: -8275535013822547139
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_38
+  - first:
+      213: -7862991885776804605
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_39
+  - first:
+      213: 6427708182642681168
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_40
+  - first:
+      213: 5215150358229188374
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_41
+  - first:
+      213: -4167568572854984341
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_42
+  - first:
+      213: -5573252543399922609
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_43
+  - first:
+      213: -1488492276321385338
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_44
+  - first:
+      213: 6735497426268408756
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_45
+  - first:
+      213: -1763984333712700424
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_46
+  - first:
+      213: 5204812406066431685
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_47
+  - first:
+      213: 3954111918949728377
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_48
+  - first:
+      213: 8100334280579784817
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_49
+  - first:
+      213: 5388947194085827584
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_50
+  - first:
+      213: -2273080235571900581
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_51
+  - first:
+      213: 521815120538944726
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_52
+  - first:
+      213: 6307170590739173542
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_53
+  - first:
+      213: -2414886441657998038
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_54
+  - first:
+      213: -1688599024839598558
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_55
+  - first:
+      213: 6628741016513730677
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_56
+  - first:
+      213: -3576855193578197826
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_57
+  - first:
+      213: 5998174171636788125
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_58
+  - first:
+      213: -1368918727251324022
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_59
+  - first:
+      213: 8038409314211611589
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_60
+  - first:
+      213: 8802515673021980329
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_61
+  - first:
+      213: -331590715370368728
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_62
+  - first:
+      213: -2032303988129485677
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_63
+  - first:
+      213: -400386513094177206
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_64
+  - first:
+      213: -7660174883524265058
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_65
+  - first:
+      213: 6066153945712697194
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_66
+  - first:
+      213: -6734106303047087329
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_67
+  - first:
+      213: 5790269623884882254
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_68
+  - first:
+      213: 8410835017373768847
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_69
+  - first:
+      213: -3045174687680096307
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_70
+  - first:
+      213: 1059722618040310438
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_71
+  - first:
+      213: 5130997322973278896
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_72
+  - first:
+      213: -6932763697003691709
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_73
+  - first:
+      213: -7997336575466085332
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_74
+  - first:
+      213: 6861025086889480122
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_75
+  - first:
+      213: 2654723835212887956
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_76
+  - first:
+      213: -765843883128467813
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_77
+  - first:
+      213: -1474828020663078852
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_78
+  - first:
+      213: -6140069303424670032
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_79
+  - first:
+      213: -8463401325711367240
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_80
+  - first:
+      213: -562872249757047636
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_81
+  - first:
+      213: -6236970042338303145
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_82
+  - first:
+      213: -5379777219163943348
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_83
+  - first:
+      213: -8124955127544764976
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_84
+  - first:
+      213: -2412996083495554679
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_85
+  - first:
+      213: -988530416978105698
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_86
+  - first:
+      213: -8201009513361237728
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_87
+  - first:
+      213: 4608656658732030293
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_88
+  - first:
+      213: 518756923867548712
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_89
+  - first:
+      213: -5589143402942936893
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_90
+  - first:
+      213: 2020866400346052377
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_91
+  - first:
+      213: -5213266254759636478
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_92
+  - first:
+      213: -1022949207758645674
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_93
+  - first:
+      213: 2203692510927679525
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_94
+  - first:
+      213: -3847438613809993685
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_95
+  - first:
+      213: -2240456749285152686
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_96
+  - first:
+      213: -8436034437381687113
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_97
+  - first:
+      213: 8877633601281801317
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_98
+  - first:
+      213: 3359150808115097649
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_99
+  - first:
+      213: -6989175397400744571
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_100
+  - first:
+      213: -8419180537354742955
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_101
+  - first:
+      213: -4941769658733014368
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_102
+  - first:
+      213: 8178990816658553289
+    second: NES - Gauntlet - Playable Characters - Playable Characters (1)_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa7b06c22a36d690800000000000000
+      internalID: -7577805401978340623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 143
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e0e366acaa27fa0800000000000000
+      internalID: -5804389183451689447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_2
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 160
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ebf09dd7ee16bb0800000000000000
+      internalID: -4944408691596083613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_3
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 143
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b3c6a0bd5d2ddc0800000000000000
+      internalID: -3615592414075667585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_4
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 160
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126553f1990598680800000000000000
+      internalID: -8752375782234040799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_5
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 143
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a6f40e9050d2ed0800000000000000
+      internalID: -2437286283361424749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_6
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 143
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b2d0b0042278760800000000000000
+      internalID: 7459968966221179706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_7
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 160
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58396d80dbbe720c0800000000000000
+      internalID: -4600449297206045819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 160
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c231705a9241260800000000000000
+      internalID: 7067319504016190490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_9
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 143
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b375caaac174cc8d0800000000000000
+      internalID: -2824804677820065989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_10
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 160
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66a33b85dd6780a0800000000000000
+      internalID: -6879409141854263698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_11
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 160
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669e556ddcad19ec0800000000000000
+      internalID: -3561825252674246298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_12
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 143
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960ba60dd254f3a60800000000000000
+      internalID: 7655913954625630313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_13
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 160
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22dc65ebe2a75800800000000000000
+      internalID: 601128209327378987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_14
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 161
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128f60726ddd59030800000000000000
+      internalID: 3500948197197936673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_15
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 144
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7929c39786e1bb0800000000000000
+      internalID: -4963414869399136306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_16
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 161
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc06e7bfb3e2237a0800000000000000
+      internalID: -6399001285382741811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_17
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 144
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30901106bbbbfac90800000000000000
+      internalID: -7156294869423421181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_18
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 161
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7fdeb57a8949af0800000000000000
+      internalID: -390519423105107982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_19
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 144
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9f13d565c31a1e0800000000000000
+      internalID: -2188401602296940073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_20
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 144
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b5fe46162370650800000000000000
+      internalID: 6198978805985401645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_21
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 161
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5794e21af3cd870800000000000000
+      internalID: 8708905740926547421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_22
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 159
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a529b029d465210800000000000000
+      internalID: 1321328830334524025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_23
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 159
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8becea524d5c9b0800000000000000
+      internalID: -5060405347969222484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_24
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 159
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c83cec688030130800000000000000
+      internalID: 3531675907876162626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_25
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 159
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc5470d0b55f1070800000000000000
+      internalID: 8079270474425851084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 126
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2873f8c81bbedc30800000000000000
+      internalID: 4386148802230450219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_27
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 126
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39898e734ceaa37d0800000000000000
+      internalID: -2937843649131013997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_28
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 126
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4090c5a14aba975b0800000000000000
+      internalID: -5370072359357380348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_29
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 126
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e24a8f78233ce900800000000000000
+      internalID: 715002689876542181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_30
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 126
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5add3d808681f910800000000000000
+      internalID: 1869423207019043423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_31
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 143
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7ea527a07ace0e0800000000000000
+      internalID: -2239231251399907346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_32
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 126
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f057f5dd4dcbd40800000000000000
+      internalID: 5601586083796422533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_33
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 126
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8496bf9127e56280800000000000000
+      internalID: -9050573744531663731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_34
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 143
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7575064575cf31c0800000000000000
+      internalID: -4521678393380080257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_35
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 126
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa8aad1b93fd1190800000000000000
+      internalID: -7989962316342195470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_36
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 128
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48423564f4cd37ea0800000000000000
+      internalID: -5876110855747984252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_37
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 128
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5def87a039cc7230800000000000000
+      internalID: 3638003809815358814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_38
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 128
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bbcc620c4672d80800000000000000
+      internalID: -8275535013822547139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_39
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 128
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305ae703a8a01e290800000000000000
+      internalID: -7862991885776804605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_40
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 126
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055e942698ec33950800000000000000
+      internalID: 6427708182642681168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_41
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 143
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f7088ae9fef5840800000000000000
+      internalID: 5215150358229188374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_42
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 126
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61a5e5b672d926c0800000000000000
+      internalID: -4167568572854984341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_43
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 143
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44fa131754d7a2b0800000000000000
+      internalID: -5573252543399922609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_44
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 143
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68483fa3920d75be0800000000000000
+      internalID: -1488492276321385338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_45
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 126
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb4946193b497d50800000000000000
+      internalID: 6735497426268408756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_46
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 143
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb43bf28911587e0800000000000000
+      internalID: -1763984333712700424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_47
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 126
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6c22a9e453b3840800000000000000
+      internalID: 5204812406066431685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 109
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970032b27d3dfd630800000000000000
+      internalID: 3954111918949728377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_49
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 109
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170a0eb5c1b2a6070800000000000000
+      internalID: 8100334280579784817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_50
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 109
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004e2d0dbe269ca40800000000000000
+      internalID: 5388947194085827584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_51
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 109
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f86cca1956470e0800000000000000
+      internalID: -2273080235571900581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_52
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 109
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4c622661cdd3700800000000000000
+      internalID: 521815120538944726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_53
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 109
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a09cc64c32978750800000000000000
+      internalID: 6307170590739173542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_54
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 109
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25611073999c7ed0800000000000000
+      internalID: -2414886441657998038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_55
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 109
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e5d5c2224e098e0800000000000000
+      internalID: -1688599024839598558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_56
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 112
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578dc5d75d40efb50800000000000000
+      internalID: 6628741016513730677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_57
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 112
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebca2c507257c5ec0800000000000000
+      internalID: -3576855193578197826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_58
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 112
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b655121abcd3350800000000000000
+      internalID: 5998174171636788125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_59
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 112
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a831ecf9baf900de0800000000000000
+      internalID: -1368918727251324022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_60
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 109
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c346c49eaa2e8f60800000000000000
+      internalID: 8038409314211611589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_61
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 110
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae984ced51d82a70800000000000000
+      internalID: 8802515673021980329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_62
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 110
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821188f4004f56bf0800000000000000
+      internalID: -331590715370368728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_63
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 109
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39caee75a4ecbc3e0800000000000000
+      internalID: -2032303988129485677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e0a22769a817af0800000000000000
+      internalID: -400386513094177206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 53
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bba2e578791b590800000000000000
+      internalID: -7660174883524265058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_66
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f1a0fafde4f2450800000000000000
+      internalID: 6066153945712697194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_67
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 100
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bc8270ff5ab82a0800000000000000
+      internalID: -6734106303047087329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_68
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41a4657b8b2b5050800000000000000
+      internalID: 5790269623884882254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_69
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 100
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cdaf2c2e949b470800000000000000
+      internalID: 8410835017373768847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_70
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc711dd61cd5db5d0800000000000000
+      internalID: -3045174687680096307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_71
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 100
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa5db04b14e4be00800000000000000
+      internalID: 1059722618040310438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_72
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b27d4b41e6f43740800000000000000
+      internalID: 5130997322973278896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_73
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 100
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3410f502620e9cf90800000000000000
+      internalID: -6932763697003691709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_74
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 0
+        width: 54
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24ea1e91c0c30190800000000000000
+      internalID: -7997336575466085332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_75
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf471b17f1473f50800000000000000
+      internalID: 6861025086889480122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_76
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 100
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49770a6434977d420800000000000000
+      internalID: 2654723835212887956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_77
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ec8b0cb0d2f55f0800000000000000
+      internalID: -765843883128467813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_78
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 100
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30b59baabb588be0800000000000000
+      internalID: -1474828020663078852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_79
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6a71100871acaa0800000000000000
+      internalID: -6140069303424670032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_80
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 100
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b36765d555fb8a80800000000000000
+      internalID: -8463401325711367240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_81
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca46e4bcba64038f0800000000000000
+      internalID: -562872249757047636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_82
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 100
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7532ca79ac4d179a0800000000000000
+      internalID: -6236970042338303145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_83
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 0
+        width: 54
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e8ef85f113755b0800000000000000
+      internalID: -5379777219163943348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_84
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 100
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5a4befb5c5e3f80800000000000000
+      internalID: -8124955127544764976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_85
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981b6deb8d0538ed0800000000000000
+      internalID: -2412996083495554679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_86
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ae95eb2d80842f0800000000000000
+      internalID: -988530416978105698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_87
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 100
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02911846c49203e80800000000000000
+      internalID: -8201009513361237728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_88
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 100
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559167b30dc35ff30800000000000000
+      internalID: 4608656658732030293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_89
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c46eb7caef23700800000000000000
+      internalID: 518756923867548712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_90
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c84ed400bf5f62b0800000000000000
+      internalID: -5589143402942936893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_91
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 100
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917162bb84f8b0c10800000000000000
+      internalID: 2020866400346052377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_92
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 100
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202558d56f1c6a7b0800000000000000
+      internalID: -5213266254759636478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_93
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65657488d11cdc1f0800000000000000
+      internalID: -1022949207758645674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_94
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520780cb9a6159e10800000000000000
+      internalID: 2203692510927679525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_95
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 100
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28ebb027f62b9ac0800000000000000
+      internalID: -3847438613809993685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_96
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 100
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2586b3cf47c48e0e0800000000000000
+      internalID: -2240456749285152686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_97
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8f6ee006f2dea80800000000000000
+      internalID: -8436034437381687113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_98
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c397289b0b33b70800000000000000
+      internalID: 8877633601281801317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_99
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 0
+        width: 54
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130baa8ccd91e9e20800000000000000
+      internalID: 3359150808115097649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_100
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d670d9106710f90800000000000000
+      internalID: -6989175397400744571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_101
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553961378ef092b80800000000000000
+      internalID: -8419180537354742955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_102
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a25a619dae4b6bb0800000000000000
+      internalID: -4941769658733014368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gauntlet - Playable Characters - Playable Characters (1)_103
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 100
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c97d1840dc918170800000000000000
+      internalID: 8178990816658553289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_0: -7577805401978340623
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_1: -5804389183451689447
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_10: -6879409141854263698
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_100: -6989175397400744571
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_101: -8419180537354742955
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_102: -4941769658733014368
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_103: 8178990816658553289
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_11: -3561825252674246298
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_12: 7655913954625630313
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_13: 601128209327378987
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_14: 3500948197197936673
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_15: -4963414869399136306
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_16: -6399001285382741811
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_17: -7156294869423421181
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_18: -390519423105107982
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_19: -2188401602296940073
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_2: -4944408691596083613
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_20: 6198978805985401645
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_21: 8708905740926547421
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_22: 1321328830334524025
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_23: -5060405347969222484
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_24: 3531675907876162626
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_25: 8079270474425851084
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_26: 4386148802230450219
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_27: -2937843649131013997
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_28: -5370072359357380348
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_29: 715002689876542181
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_3: -3615592414075667585
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_30: 1869423207019043423
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_31: -2239231251399907346
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_32: 5601586083796422533
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_33: -9050573744531663731
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_34: -4521678393380080257
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_35: -7989962316342195470
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_36: -5876110855747984252
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_37: 3638003809815358814
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_38: -8275535013822547139
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_39: -7862991885776804605
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_4: -8752375782234040799
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_40: 6427708182642681168
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_41: 5215150358229188374
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_42: -4167568572854984341
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_43: -5573252543399922609
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_44: -1488492276321385338
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_45: 6735497426268408756
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_46: -1763984333712700424
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_47: 5204812406066431685
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_48: 3954111918949728377
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_49: 8100334280579784817
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_5: -2437286283361424749
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_50: 5388947194085827584
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_51: -2273080235571900581
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_52: 521815120538944726
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_53: 6307170590739173542
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_54: -2414886441657998038
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_55: -1688599024839598558
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_56: 6628741016513730677
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_57: -3576855193578197826
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_58: 5998174171636788125
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_59: -1368918727251324022
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_6: 7459968966221179706
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_60: 8038409314211611589
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_61: 8802515673021980329
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_62: -331590715370368728
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_63: -2032303988129485677
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_64: -400386513094177206
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_65: -7660174883524265058
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_66: 6066153945712697194
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_67: -6734106303047087329
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_68: 5790269623884882254
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_69: 8410835017373768847
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_7: -4600449297206045819
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_70: -3045174687680096307
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_71: 1059722618040310438
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_72: 5130997322973278896
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_73: -6932763697003691709
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_74: -7997336575466085332
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_75: 6861025086889480122
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_76: 2654723835212887956
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_77: -765843883128467813
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_78: -1474828020663078852
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_79: -6140069303424670032
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_8: 7067319504016190490
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_80: -8463401325711367240
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_81: -562872249757047636
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_82: -6236970042338303145
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_83: -5379777219163943348
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_84: -8124955127544764976
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_85: -2412996083495554679
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_86: -988530416978105698
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_87: -8201009513361237728
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_88: 4608656658732030293
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_89: 518756923867548712
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_9: -2824804677820065989
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_90: -5589143402942936893
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_91: 2020866400346052377
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_92: -5213266254759636478
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_93: -1022949207758645674
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_94: 2203692510927679525
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_95: -3847438613809993685
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_96: -2240456749285152686
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_97: -8436034437381687113
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_98: 8877633601281801317
+      NES - Gauntlet - Playable Characters - Playable Characters (1)_99: 3359150808115097649
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

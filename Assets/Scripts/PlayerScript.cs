@@ -12,7 +12,6 @@ public class PlayerScript : MonoBehaviour
     public float respawnTime = 2f;
     private bool isInvulnerable = false;
     public float moveData;
-   
     private int currentHealth;
     private Vector3 spawnPosition;
 
@@ -121,6 +120,21 @@ public class PlayerScript : MonoBehaviour
         rb.linearVelocity = moveInput * movementSpeed * stickSpeed;
     }
 
+    public void PlayerTakeDamage(int damageTaken)
+    {
+        if (isInvulnerable) return;
+        currentHealth -= damageTaken;
+        lives--;
+
+        ScoreTimeManager.Instance.UpdateHUD(lives, false);
+
+        if (currentHealth <= 0)
+        {
+            Debug.Log("Player Died!");
+            PlayerSurvival();
+        }
+    }
+
     public void PlayerSurvival()
     {
         lives--;
@@ -137,21 +151,6 @@ public class PlayerScript : MonoBehaviour
             Debug.Log("Game Over!");
             GameManager.Instance.ShowGameOver();
             gameObject.SetActive(false);
-        }
-    }
-
-    public void PlayerTakeDamage(int damageTaken)
-    {
-        if (isInvulnerable) return;
-        currentHealth -= damageTaken;
-        lives--;
-
-        ScoreTimeManager.Instance.UpdateHUD(lives, false);
-
-        if (currentHealth <= 0)
-        {
-            Debug.Log("Player Died!");
-            PlayerSurvival();
         }
     }
 
