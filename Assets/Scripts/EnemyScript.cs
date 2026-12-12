@@ -52,7 +52,7 @@ public class EnemyScript : MonoBehaviour
 
         if (enemyCurrentHealth <= 0)
         {
-            Debug.Log("Enemy Defeated!");
+            ScoreTimeManager.Instance.AddScore(scoreValue);
             Destroy(gameObject); // Change to gameObject.SetActive(false) if later using pooling/respawning
         }
     }

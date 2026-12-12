@@ -21,10 +21,12 @@ public class WeaponScript : MonoBehaviour
     void Start()
     {
         if (player == null)
+        {
             player = GetComponentInParent<PlayerScript>();
-
+        }
+            
         // Records where weapon is spawned to track its range.
-        localStartPosition = transform.position;
+        localStartPosition = transform.localPosition;
     }
 
     // Update is called once per frame
@@ -41,8 +43,10 @@ public class WeaponScript : MonoBehaviour
     {
         // Prevents firing if already mid-flight or on cooldown
         if (isFiring || Time.time < nextAttackTime)
+        {
             return;
-
+        }
+            
         fireOrigin = transform.position;
         fireDirection = (player != null) ? player.LastMoveDirection : Vector2.right;
         isFiring = true;
@@ -54,7 +58,9 @@ public class WeaponScript : MonoBehaviour
     {
         // Prevents attacking if broken or on cooldown.
         if (Time.time < nextAttackTime)
+        {
             return;
+        }
 
         if (targetEnemy != null)
         {
@@ -68,6 +74,7 @@ public class WeaponScript : MonoBehaviour
     {
         // Calculate distance traveled from the spawn point
         float distanceTraveled = Vector3.Distance(fireOrigin, transform.position);
+
         if (distanceTraveled >= weaponRange)
         {
             ResetWeapon();
@@ -95,7 +102,6 @@ public class WeaponScript : MonoBehaviour
             EnemyScript enemy = collision.GetComponent<EnemyScript>();
             WeaponDealDamage(enemy);
         }
-        // Optional: Return immediately if the weapon hits a Wall
         else if (isFiring && collision.CompareTag("Wall"))
         {
             ResetWeapon();

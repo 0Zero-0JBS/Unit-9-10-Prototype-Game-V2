@@ -91,8 +91,10 @@ public class GameManager : MonoBehaviour
     public void Resume()
     {
         if (AudioManager.Instance != null && AudioManager.Instance.buttonPress != null)
+        {
             AudioManager.Instance.PlaySFX(AudioManager.Instance.buttonPress);
-
+        }
+            
         SwitchMenuState(MenuState.None);
     }
 
@@ -127,8 +129,10 @@ public class GameManager : MonoBehaviour
     public void ShowGameOver()
     {
         if (AudioManager.Instance != null && AudioManager.Instance.gameOverSound != null)
+        {
             AudioManager.Instance.PlaySFX(AudioManager.Instance.gameOverSound);
-
+        }
+            
         SwitchMenuState(MenuState.GameOver);
     }
 

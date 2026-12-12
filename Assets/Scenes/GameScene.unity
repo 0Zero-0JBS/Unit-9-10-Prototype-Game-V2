@@ -260,8 +260,12 @@ MonoBehaviour:
   movementSpeed: 10
   maxHealth: 100
   lives: 3
+  hitInvulnerabilityTime: 1
   respawnTime: 2
   moveData: 0
+  healthBarSlider: {fileID: 0}
+  gameManager: {fileID: 0}
+  weapon: {fileID: 0}
   attackDuration: 0.3
   attackCooldown: 0.5
   isAttacking: 0
@@ -420,8 +424,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1012272843}
-  - {fileID: 1789678774}
   - {fileID: 1968781607}
+  - {fileID: 1789678774}
   - {fileID: 604508606}
   - {fileID: 1816305651}
   - {fileID: 772782949}
@@ -483,7 +487,7 @@ GameObject:
   - component: {fileID: 92686017}
   m_Layer: 0
   m_Name: Wall (2)
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -759,7 +763,7 @@ GameObject:
   - component: {fileID: 274737526}
   m_Layer: 0
   m_Name: Wall (3)
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1684,9 +1688,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 604508605}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 85326b9874a09264abdc52631b326f21, type: 3}
+  m_Script: {fileID: 11500000, guid: 6d54531977ecb194c95e2d3aa7a5d72a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AttackButton
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.OnScreen.OnScreenButton
+  m_ControlPath: <Gamepad>/buttonNorth
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -3634,7 +3639,7 @@ GameObject:
   - component: {fileID: 1325579523}
   m_Layer: 0
   m_Name: Wall
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3848,7 +3853,7 @@ GameObject:
   - component: {fileID: 1466045111}
   m_Layer: 0
   m_Name: Wall (1)
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4714,11 +4719,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1816305650}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ffe9f1c3ff412f43bf645a58a2e4377, type: 3}
+  m_Script: {fileID: 11500000, guid: 6d54531977ecb194c95e2d3aa7a5d72a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DashButton
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.OnScreen.OnScreenButton
+  m_ControlPath: <Gamepad>/buttonWest
 --- !u!1 &1900201659
 GameObject:
   m_ObjectHideFlags: 0

@@ -233,9 +233,10 @@ public class AudioManager : MonoBehaviour
             musicSource.volume = Mathf.Lerp(startVolume, 0f, t / duration);
             yield return null;
         }
-        musicSource.volume = 0f;
 
+        musicSource.volume = 0f;
         musicSource.clip = newClip;
+
         if (newClip != null)
         {
             musicSource.Play();
@@ -285,7 +286,6 @@ public class AudioManager : MonoBehaviour
         AudioSource source = GetAudioSource();
         if (source != null)
         {
-
             source.clip = clip;
             source.volume = projectSfxVolume;
             source.pitch = Random.Range(minPitch, maxPitch);

@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerScript : MonoBehaviour
@@ -9,13 +10,19 @@ public class PlayerScript : MonoBehaviour
     [SerializeField] private float movementSpeed = 10f;
     [SerializeField] private int maxHealth = 100;
     [SerializeField] private int lives = 2;
+    [SerializeField] private float hitInvulnerabilityTime = 1f;
     public float respawnTime = 2f;
     private bool isInvulnerable = false;
     public float moveData;
     private int currentHealth;
     private Vector3 spawnPosition;
 
+    [Header("UI References")]
+    [SerializeField] private Slider healthBarSlider;
+    [SerializeField] private GameManager gameManager;
+
     [Header("Attack Settings")]
+    [SerializeField] private WeaponScript weapon;
     [SerializeField] private float attackDuration = 0.3f;
     [SerializeField] private float attackCooldown = 0.5f;
     public bool isAttacking;
@@ -49,16 +56,34 @@ public class PlayerScript : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
 
+        if (weapon == null)
+        {
+            weapon = GetComponentInChildren<WeaponScript>();
+        }
+            
         currentHealth = maxHealth;
         spawnPosition = transform.position;
+
+        if (healthBarSlider != null)
+        {
+            healthBarSlider.maxValue = maxHealth;
+            healthBarSlider.value = currentHealth;
+        }
+
+        if (ScoreTimeManager.Instance != null)
+        {
+            ScoreTimeManager.Instance.UpdateHUD(lives, false);
+        }
     }
 
     // Enable and disable the InputAction so it properly listens for input
     private void OnEnable()
     {
         if (moveActionToUse != null)
+        {
             moveActionToUse.action.Enable();
-
+        }
+            
         if (attackActionToUse != null)
         {
             attackActionToUse.action.Enable();
@@ -75,8 +100,10 @@ public class PlayerScript : MonoBehaviour
     private void OnDisable()
     {
         if (moveActionToUse != null)
+        {
             moveActionToUse.action.Disable();
-
+        }
+            
         if (attackActionToUse != null)
         {
             attackActionToUse.action.performed -= OnAttack;
@@ -108,10 +135,8 @@ public class PlayerScript : MonoBehaviour
 
     void FixedUpdate()
     {
-        // Stops normal movement from overriding dash velocity
         if (isDashing) return;
 
-        // Applys physics-based movement in FixedUpdate
         PlayerMovement();
     }
 
@@ -124,32 +149,62 @@ public class PlayerScript : MonoBehaviour
     {
         if (isInvulnerable) return;
         currentHealth -= damageTaken;
-        lives--;
+        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
 
-        ScoreTimeManager.Instance.UpdateHUD(lives, false);
-
+        if (healthBarSlider != null)
+        {
+            healthBarSlider.value = currentHealth;
+        }
+            
         if (currentHealth <= 0)
         {
             Debug.Log("Player Died!");
             PlayerSurvival();
         }
+        else
+        {
+            StartCoroutine(DamageInvulnerabilityRoutine());
+        }
+    }
+
+    private IEnumerator DamageInvulnerabilityRoutine()
+    {
+        isInvulnerable = true;
+        yield return new WaitForSeconds(hitInvulnerabilityTime);
+        isInvulnerable = false;
     }
 
     public void PlayerSurvival()
     {
         lives--;
 
+        if (ScoreTimeManager.Instance != null)
+        {
+            ScoreTimeManager.Instance.UpdateHUD(lives, false);
+        }
+            
         if (lives > 0)
         {
             Debug.Log($"Player Respawned! Lives remaining: {lives}");
             currentHealth = maxHealth;
+
+            if (healthBarSlider != null)
+            {
+                healthBarSlider.value = currentHealth;
+            }
+
             transform.position = spawnPosition;
             rb.linearVelocity = Vector2.zero;
         }
         else
         {
             Debug.Log("Game Over!");
-            GameManager.Instance.ShowGameOver();
+
+            if (gameManager != null)
+            {
+                gameManager.ShowGameOver();
+            }
+
             gameObject.SetActive(false);
         }
     }
@@ -205,8 +260,9 @@ public class PlayerScript : MonoBehaviour
 
     public void PlayerAttack()
     {
-        // Trigger your animation or enable your weapon hitbox here
-        // For example anim.SetTrigger("Attack");
-        Debug.Log($"Attacking towards {LastMoveDirection}");
+        if (weapon != null)
+        {
+            weapon.FireWeapon();
+        }
     }
 }

@@ -25,8 +25,14 @@ public class ScoreTimeManager : MonoBehaviour
 
     void Awake()
     {
-        if (Instance == null) { Instance = this; }
-        else { Destroy(gameObject); return; }
+        if (Instance == null)
+        { 
+            Instance = this;
+        }
+        else 
+        { 
+            Destroy(gameObject); return; 
+        }
 
         highScore = PlayerPrefs.GetInt("High Score", 0);
         bestTime = PlayerPrefs.GetFloat("Best Time", 0f);
