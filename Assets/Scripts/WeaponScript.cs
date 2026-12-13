@@ -56,17 +56,10 @@ public class WeaponScript : MonoBehaviour
     // Call this when hitting an enemy for example via trigger collider or attack hitbox.
     public void WeaponDealDamage(EnemyScript targetEnemy)
     {
-        // Prevents attacking if broken or on cooldown.
-        if (Time.time < nextAttackTime)
-        {
-            return;
-        }
-
         if (targetEnemy != null)
         {
             targetEnemy.EnemyTakeDamage(weaponDamage);
-            
-            nextAttackTime = Time.time + attackCooldown;
+            ResetWeapon();
         }
     }
 
@@ -89,8 +82,7 @@ public class WeaponScript : MonoBehaviour
 
     private void ResetWeapon()
     {
-        isFiring = false;
-        transform.localPosition = localStartPosition;
+        Destroy(gameObject);
     }
 
     // Automatically deals damage if the weapon uses a 2D Trigger Collider
@@ -106,5 +98,12 @@ public class WeaponScript : MonoBehaviour
         {
             ResetWeapon();
         }
+    }
+
+    public void SetDirection(Vector2 direction)
+    {
+        fireDirection = direction;
+        fireOrigin = transform.position;
+        isFiring = true;
     }
 }

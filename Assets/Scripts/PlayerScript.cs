@@ -23,6 +23,7 @@ public class PlayerScript : MonoBehaviour
 
     [Header("Attack Settings")]
     [SerializeField] private WeaponScript weapon;
+    [SerializeField] private Transform firePoint;
     [SerializeField] private float attackDuration = 0.3f;
     [SerializeField] private float attackCooldown = 0.5f;
     public bool isAttacking;
@@ -262,7 +263,11 @@ public class PlayerScript : MonoBehaviour
     {
         if (weapon != null)
         {
-            weapon.FireWeapon();
+            // Spawn a fresh copy of the weapon prefab
+            WeaponScript spawnedWeapon = Instantiate(weapon, transform.position, Quaternion.identity);
+
+            // Tell the spawned projectile who fired it and which way to fly
+            spawnedWeapon.SetDirection(LastMoveDirection);
         }
     }
 }
