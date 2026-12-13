@@ -124,8 +124,6 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    
-
     public void ShowGameOver()
     {
         if (AudioManager.Instance != null && AudioManager.Instance.gameOverSound != null)

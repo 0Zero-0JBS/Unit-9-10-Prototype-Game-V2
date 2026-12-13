@@ -10,7 +10,7 @@ public class PlayerScript : MonoBehaviour
     [SerializeField] private float movementSpeed = 10f;
     [SerializeField] private int maxHealth = 100;
     [SerializeField] private int lives = 2;
-    [SerializeField] private float hitInvulnerabilityTime = 1f;
+    [SerializeField] private float invulnerabilityTime = 1f;
     public float respawnTime = 2f;
     private bool isInvulnerable = false;
     public float moveData;
@@ -171,7 +171,7 @@ public class PlayerScript : MonoBehaviour
     private IEnumerator DamageInvulnerabilityRoutine()
     {
         isInvulnerable = true;
-        yield return new WaitForSeconds(hitInvulnerabilityTime);
+        yield return new WaitForSeconds(invulnerabilityTime);
         isInvulnerable = false;
     }
 
