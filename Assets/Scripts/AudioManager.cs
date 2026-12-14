@@ -13,6 +13,7 @@ public class AudioManager : MonoBehaviour
 
     [Header("Audio Sources")]
     public AudioSource musicSource;
+    public AudioSource sfxSource;
 
     [Header("Sound Effect Systems")]
     [SerializeField] private int sfxPoolSize = 20;

@@ -10,6 +10,7 @@ public class EnemyScript : MonoBehaviour
     public int scoreValue = 100;
     private int enemyCurrentHealth;
 
+    private Transform playerTransform;
     private Rigidbody2D rb;
     private float direction = 1f;
     private Vector3 spawnPosition;
@@ -19,6 +20,8 @@ public class EnemyScript : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         spawnPosition = transform.position;
+        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+        if (playerObj != null) playerTransform = playerObj.transform;
         EnemySpawn();
     }
 
@@ -28,7 +31,7 @@ public class EnemyScript : MonoBehaviour
         
     }
 
-    void FixedUpdate()
+    private void FixedUpdate()
     {
         EnemyMovement();
     }
@@ -42,8 +45,9 @@ public class EnemyScript : MonoBehaviour
 
     public void EnemyMovement()
     {
-        // This code moves horizontally while preserving vertical gravity
-        rb.linearVelocity = new Vector2(direction * enemySpeed, rb.linearVelocity.y);
+        if (playerTransform == null) return;
+        Vector2 moveDir = (playerTransform.position - transform.position).normalized;
+        rb.linearVelocity = moveDir * enemySpeed;
     }
 
     public void EnemyTakeDamage(int damageTaken)

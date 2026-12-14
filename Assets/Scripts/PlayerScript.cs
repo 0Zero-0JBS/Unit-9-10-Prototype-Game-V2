@@ -9,7 +9,7 @@ public class PlayerScript : MonoBehaviour
     [Header("Player Mechanics")]
     [SerializeField] private float movementSpeed = 10f;
     [SerializeField] private int maxHealth = 100;
-    [SerializeField] private int lives = 2;
+    [SerializeField] public int lives = 2;
     [SerializeField] private float invulnerabilityTime = 1f;
     public float respawnTime = 2f;
     private bool isInvulnerable = false;
