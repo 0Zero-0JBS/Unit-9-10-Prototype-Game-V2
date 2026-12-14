@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -16,10 +17,7 @@ public class MainMenuManager : MonoBehaviour
     [Header("Menu Panels")]
     public GameObject mainMenu;
     public GameObject settingsMenu;
-    public GameObject quitMenu;
-
-    [Header("Continue Button")]
-    public GameObject mainContinueButton;
+    public GameObject quitPanel;
 
     private MenuState currentMenuState = MenuState.MainMenu;
 
@@ -57,7 +55,7 @@ public class MainMenuManager : MonoBehaviour
     {
         if (mainMenu != null) mainMenu.SetActive(false);
         if (settingsMenu != null) settingsMenu.SetActive(false);
-        if (quitMenu != null) quitMenu.SetActive(false);
+        if (quitPanel != null) quitPanel.SetActive(false);
 
         currentMenuState = newState;
 
@@ -77,7 +75,7 @@ public class MainMenuManager : MonoBehaviour
                 break;
 
             case MenuState.QuitConfirmation:
-                if (quitMenu != null) quitMenu.SetActive(true);
+                if (quitPanel != null) quitPanel.SetActive(true);
                 break;
         }
     }
