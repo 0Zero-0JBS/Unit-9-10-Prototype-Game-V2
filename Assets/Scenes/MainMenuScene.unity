@@ -1951,6 +1951,8 @@ MonoBehaviour:
   mainMenuMusic: {fileID: 8300000, guid: 0d05746e266b7d9419e2da8e4affac6a, type: 3}
   gameMusic: {fileID: 8300000, guid: b870b365ad0c00c45be5f42ccecc9d2f, type: 3}
   buttonPress: {fileID: 8300000, guid: c1f19bec7c3dd574a891fe9a62bf4909, type: 3}
+  attackButtonPress: {fileID: 8300000, guid: 6cfb520695348944cbd14fb15109a72b, type: 3}
+  dashButtonPress: {fileID: 8300000, guid: 496faa76e9ed6d74cb7557a57b379a2e, type: 3}
   scorePointsSound: {fileID: 8300000, guid: 963917bd8e0fd304c85db23598a8cf85, type: 3}
   gameOverSound: {fileID: 8300000, guid: 5fb7489d491bc07408d7d4bc72daf727, type: 3}
   projectSfxVolume: 0.8
