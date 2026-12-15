@@ -586,10 +586,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de17ac9762fec7d49a6966281faac6dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingsManager
-  audioMixer: {fileID: 0}
-  musicSlider: {fileID: 0}
-  sfxSlider: {fileID: 0}
-  settingsBackButton: {fileID: 0}
+  audioMixer: {fileID: 24100000, guid: 7e4bb418778f76d46a5faef01be72552, type: 2}
+  musicSlider: {fileID: 401739478}
+  sfxSlider: {fileID: 1328270904}
+  settingsBackButton: {fileID: 1497799404}
 --- !u!114 &60246455
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -605,9 +605,8 @@ MonoBehaviour:
   mainMenu: {fileID: 529990622}
   settingsMenu: {fileID: 942952834}
   quitPanel: {fileID: 1221278132}
-  mainContinueButton: {fileID: 0}
-  mainMenuHighScoreText: {fileID: 0}
-  mainMenuBestTimeText: {fileID: 0}
+  mainMenuHighScoreText: {fileID: 162699989}
+  mainMenuBestTimeText: {fileID: 57742255}
 --- !u!1 &98115837
 GameObject:
   m_ObjectHideFlags: 0
@@ -757,7 +756,7 @@ GameObject:
   - component: {fileID: 162699990}
   - component: {fileID: 162699989}
   m_Layer: 5
-  m_Name: Main Menu Score Text
+  m_Name: Main Menu High Score Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1953,13 +1952,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42d362764eff0d04c8fb48d7331d6bf0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  audioMixer: {fileID: 0}
-  musicMixerGroup: {fileID: 0}
-  musicSource: {fileID: 0}
-  sfxSource: {fileID: 0}
+  audioMixer: {fileID: 24100000, guid: 7e4bb418778f76d46a5faef01be72552, type: 2}
+  musicMixerGroup: {fileID: -4310966996195353755, guid: 7e4bb418778f76d46a5faef01be72552, type: 2}
+  musicSource: {fileID: 1928829529}
+  sfxSource: {fileID: 1561311118}
   sfxPoolSize: 20
-  mainMenuMusic: {fileID: 0}
-  gameMusic: {fileID: 0}
+  mainMenuMusic: {fileID: 8300000, guid: 0d05746e266b7d9419e2da8e4affac6a, type: 3}
+  gameMusic: {fileID: 8300000, guid: b870b365ad0c00c45be5f42ccecc9d2f, type: 3}
   buttonPress: {fileID: 0}
   scorePointsSound: {fileID: 0}
   gameOverSound: {fileID: 0}
@@ -1986,7 +1985,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &529990623
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3163,7 +3162,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1221278133
 RectTransform:
   m_ObjectHideFlags: 0
