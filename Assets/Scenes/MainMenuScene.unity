@@ -1959,7 +1959,7 @@ MonoBehaviour:
   sfxPoolSize: 20
   mainMenuMusic: {fileID: 8300000, guid: 0d05746e266b7d9419e2da8e4affac6a, type: 3}
   gameMusic: {fileID: 8300000, guid: b870b365ad0c00c45be5f42ccecc9d2f, type: 3}
-  buttonPress: {fileID: 0}
+  buttonPress: {fileID: 8300000, guid: c1f19bec7c3dd574a891fe9a62bf4909, type: 3}
   scorePointsSound: {fileID: 0}
   gameOverSound: {fileID: 0}
   projectSfxVolume: 0.8
