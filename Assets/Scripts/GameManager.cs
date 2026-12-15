@@ -171,7 +171,7 @@ public class GameManager : MonoBehaviour
             AudioManager.Instance.TransitionToMusic(AudioManager.Instance.mainMenuMusic, 0.75f);
         }
 
-        SceneManager.LoadScene("MainMenu");
+        SceneManager.LoadScene("MainMenuScene");
     }
 
     private void PlayTransitionAudio()

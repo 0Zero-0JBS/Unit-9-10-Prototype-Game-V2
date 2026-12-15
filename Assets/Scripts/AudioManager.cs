@@ -25,6 +25,8 @@ public class AudioManager : MonoBehaviour
 
     [Header("Button Sounds")]
     public AudioClip buttonPress;
+    public AudioClip attackButtonPress;
+    public AudioClip dashButtonPress;
 
     [Header("Game Sound Effects")]
     public AudioClip scorePointsSound;
@@ -96,11 +98,11 @@ public class AudioManager : MonoBehaviour
     {
         if (musicSource == null || !musicSource.isPlaying) return;
 
-        if ((currentSceneName == "MainMenu") && musicSource.clip == mainMenuMusic)
+        if ((currentSceneName == "MainMenuScene") && musicSource.clip == mainMenuMusic)
         {
             savedMainMenuMusicTime = musicSource.time;
         }
-        else if (currentSceneName == "Game" && musicSource.clip == gameMusic)
+        else if (currentSceneName == "GameScene" && musicSource.clip == gameMusic)
         {
             savedGameMusicTime = musicSource.time;
         }
@@ -115,7 +117,7 @@ public class AudioManager : MonoBehaviour
         musicSource.loop = true;
         musicSource.playOnAwake = false;
 
-        if (activeScene == "Game")
+        if (activeScene == "GameScene")
         {
             if (musicSource.clip == mainMenuMusic && musicSource.isPlaying)
             {
@@ -135,7 +137,7 @@ public class AudioManager : MonoBehaviour
                 musicSource.Play();
             }
         }
-        else if (activeScene == "MainMenu")
+        else if (activeScene == "MainMenuScene")
         {
             if (musicSource.clip == mainMenuMusic && musicSource.isPlaying)
             {
@@ -296,4 +298,7 @@ public class AudioManager : MonoBehaviour
 
     public void PlayScorePointsSound() => PlaySFXWithPitch(scorePointsSound, 0.95f, 1.05f);
     public void PlayGameOverSound() => PlaySFXWithPitch(gameOverSound, 1f, 1.4f);
+    public void PlayButtonPressSound() => PlaySFX(buttonPress);
+    public void PlayAttackSound() => PlaySFXWithPitch(attackButtonPress, 0.9f, 1.1f);
+    public void PlayDashSound() => PlaySFXWithPitch(dashButtonPress, 0.95f, 1.05f);
 }

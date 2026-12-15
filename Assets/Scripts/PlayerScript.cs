@@ -225,6 +225,8 @@ public class PlayerScript : MonoBehaviour
 
         PlayerAttack();
 
+        if (AudioManager.Instance != null) AudioManager.Instance.PlayAttackSound();
+
         yield return new WaitForSeconds(attackDuration);
 
         isAttacking = false;
@@ -246,6 +248,8 @@ public class PlayerScript : MonoBehaviour
         canDash = false;
         isDashing = true;
         isInvulnerable = true;
+
+        if (AudioManager.Instance != null) AudioManager.Instance.PlayDashSound();
 
         // Dashes in the last direction the player moved
         rb.linearVelocity = LastMoveDirection * dashSpeed;

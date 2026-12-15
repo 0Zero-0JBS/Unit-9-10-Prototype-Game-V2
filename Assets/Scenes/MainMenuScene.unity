@@ -131,7 +131,6 @@ GameObject:
   - component: {fileID: 28553914}
   - component: {fileID: 28553913}
   - component: {fileID: 28553912}
-  - component: {fileID: 28553911}
   m_Layer: 5
   m_Name: Quit No Button
   m_TagString: Untagged
@@ -159,20 +158,6 @@ RectTransform:
   m_AnchoredPosition: {x: 759.04895, y: 0}
   m_SizeDelta: {x: 350, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &28553911
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 28553909}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 50dc147a7b91574459370eff9cc82aab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonScript
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
 --- !u!114 &28553912
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -220,6 +205,18 @@ MonoBehaviour:
       - m_Target: {fileID: 60246455}
         m_TargetAssemblyTypeName: MainMenuManager, Assembly-CSharp
         m_MethodName: CloseQuitMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 529114813}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayButtonPressSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1122,7 +1119,6 @@ GameObject:
   - component: {fileID: 279878171}
   - component: {fileID: 279878170}
   - component: {fileID: 279878169}
-  - component: {fileID: 279878168}
   m_Layer: 5
   m_Name: Settings Button
   m_TagString: Untagged
@@ -1150,20 +1146,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -150}
   m_SizeDelta: {x: 380, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &279878168
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 279878166}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 50dc147a7b91574459370eff9cc82aab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonScript
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
 --- !u!114 &279878169
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1211,6 +1193,18 @@ MonoBehaviour:
       - m_Target: {fileID: 60246455}
         m_TargetAssemblyTypeName: MainMenuManager, Assembly-CSharp
         m_MethodName: OpenSettingsMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 529114813}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayButtonPressSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1635,7 +1629,6 @@ GameObject:
   - component: {fileID: 454819761}
   - component: {fileID: 454819760}
   - component: {fileID: 454819759}
-  - component: {fileID: 454819758}
   m_Layer: 5
   m_Name: Quit Button
   m_TagString: Untagged
@@ -1663,20 +1656,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -325}
   m_SizeDelta: {x: 380, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &454819758
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 454819756}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 50dc147a7b91574459370eff9cc82aab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonScript
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
 --- !u!114 &454819759
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1724,6 +1703,18 @@ MonoBehaviour:
       - m_Target: {fileID: 60246455}
         m_TargetAssemblyTypeName: MainMenuManager, Assembly-CSharp
         m_MethodName: OpenQuitMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 529114813}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayButtonPressSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1960,8 +1951,8 @@ MonoBehaviour:
   mainMenuMusic: {fileID: 8300000, guid: 0d05746e266b7d9419e2da8e4affac6a, type: 3}
   gameMusic: {fileID: 8300000, guid: b870b365ad0c00c45be5f42ccecc9d2f, type: 3}
   buttonPress: {fileID: 8300000, guid: c1f19bec7c3dd574a891fe9a62bf4909, type: 3}
-  scorePointsSound: {fileID: 0}
-  gameOverSound: {fileID: 0}
+  scorePointsSound: {fileID: 8300000, guid: 963917bd8e0fd304c85db23598a8cf85, type: 3}
+  gameOverSound: {fileID: 8300000, guid: 5fb7489d491bc07408d7d4bc72daf727, type: 3}
   projectSfxVolume: 0.8
   projectMusicVolume: 0.5
   dynamicMusicSpeedScaling: 0
@@ -2767,7 +2758,6 @@ GameObject:
   - component: {fileID: 947886341}
   - component: {fileID: 947886340}
   - component: {fileID: 947886339}
-  - component: {fileID: 947886338}
   m_Layer: 5
   m_Name: Quit Yes Button
   m_TagString: Untagged
@@ -2795,20 +2785,6 @@ RectTransform:
   m_AnchoredPosition: {x: -759.04895, y: 0}
   m_SizeDelta: {x: 350, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &947886338
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 947886336}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 50dc147a7b91574459370eff9cc82aab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonScript
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
 --- !u!114 &947886339
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2856,6 +2832,18 @@ MonoBehaviour:
       - m_Target: {fileID: 60246455}
         m_TargetAssemblyTypeName: MainMenuManager, Assembly-CSharp
         m_MethodName: QuitGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 529114813}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayButtonPressSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3608,7 +3596,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1497799403}
-  - component: {fileID: 1497799407}
   - component: {fileID: 1497799406}
   - component: {fileID: 1497799405}
   - component: {fileID: 1497799404}
@@ -3695,6 +3682,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 529114813}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayButtonPressSound
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1497799405
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3733,20 +3732,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1497799402}
   m_CullTransparentMesh: 1
---- !u!114 &1497799407
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1497799402}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 50dc147a7b91574459370eff9cc82aab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonScript
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
 --- !u!1 &1524768393
 GameObject:
   m_ObjectHideFlags: 0
@@ -3759,7 +3744,6 @@ GameObject:
   - component: {fileID: 1524768398}
   - component: {fileID: 1524768397}
   - component: {fileID: 1524768396}
-  - component: {fileID: 1524768395}
   m_Layer: 5
   m_Name: New Game Button
   m_TagString: Untagged
@@ -3787,20 +3771,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 25}
   m_SizeDelta: {x: 380, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1524768395
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1524768393}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 50dc147a7b91574459370eff9cc82aab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonScript
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
 --- !u!114 &1524768396
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3848,6 +3818,18 @@ MonoBehaviour:
       - m_Target: {fileID: 60246455}
         m_TargetAssemblyTypeName: MainMenuManager, Assembly-CSharp
         m_MethodName: PlayGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 529114813}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayButtonPressSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

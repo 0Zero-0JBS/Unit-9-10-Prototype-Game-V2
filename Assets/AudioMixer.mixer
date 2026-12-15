@@ -34,7 +34,7 @@ AudioMixerGroupController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Music
+  m_Name: MusicVol
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: 05755db315cbe554f858ab0e6013003f
   m_Children: []
@@ -53,7 +53,7 @@ AudioMixerGroupController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: SFX
+  m_Name: SFXVol
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: 354e76c1796450048b5bb4e3ef2088d5
   m_Children: []
@@ -81,7 +81,13 @@ AudioMixerController:
   m_SuspendThreshold: -80
   m_EnableSuspend: 1
   m_UpdateMode: 0
-  m_ExposedParameters: []
+  m_ExposedParameters:
+  - guid: 855b3ad0c186bf547ae59653e4343c24
+    name: Master
+  - guid: aadc405db8a9b9241b20f83026b6f7e2
+    name: Music
+  - guid: 2671a3f63823e884c8ddf3517600cea4
+    name: SFX
   m_AudioMixerGroupViews:
   - guids:
     - abe24365b98a16146811d33d3edf026d

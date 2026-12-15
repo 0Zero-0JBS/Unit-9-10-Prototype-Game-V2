@@ -3080,7 +3080,6 @@ GameObject:
   - component: {fileID: 604508609}
   - component: {fileID: 604508608}
   - component: {fileID: 604508607}
-  - component: {fileID: 604508610}
   - component: {fileID: 604508611}
   m_Layer: 5
   m_Name: Attack Button
@@ -3191,20 +3190,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 604508605}
   m_CullTransparentMesh: 1
---- !u!114 &604508610
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 604508605}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 50dc147a7b91574459370eff9cc82aab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonScript
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
 --- !u!114 &604508611
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4960,7 +4945,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1012272843}
-  - component: {fileID: 1012272847}
   - component: {fileID: 1012272846}
   - component: {fileID: 1012272845}
   - component: {fileID: 1012272844}
@@ -5047,6 +5031,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1211448207}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayButtonPressSound
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1012272845
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5085,20 +5081,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1012272842}
   m_CullTransparentMesh: 1
---- !u!114 &1012272847
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1012272842}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 50dc147a7b91574459370eff9cc82aab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonScript
-  audioSource: {fileID: 0}
-  pressedSound: {fileID: 0}
 --- !u!1 &1029639297
 GameObject:
   m_ObjectHideFlags: 0
@@ -5776,11 +5758,11 @@ MonoBehaviour:
   musicSource: {fileID: 2025863520}
   sfxSource: {fileID: 293251924}
   sfxPoolSize: 20
-  mainMenuMusic: {fileID: 0}
-  gameMusic: {fileID: 0}
-  buttonPress: {fileID: 0}
-  scorePointsSound: {fileID: 0}
-  gameOverSound: {fileID: 0}
+  mainMenuMusic: {fileID: 8300000, guid: 0d05746e266b7d9419e2da8e4affac6a, type: 3}
+  gameMusic: {fileID: 8300000, guid: b870b365ad0c00c45be5f42ccecc9d2f, type: 3}
+  buttonPress: {fileID: 8300000, guid: c1f19bec7c3dd574a891fe9a62bf4909, type: 3}
+  scorePointsSound: {fileID: 8300000, guid: 963917bd8e0fd304c85db23598a8cf85, type: 3}
+  gameOverSound: {fileID: 8300000, guid: 5fb7489d491bc07408d7d4bc72daf727, type: 3}
   projectSfxVolume: 0.8
   projectMusicVolume: 0.5
   dynamicMusicSpeedScaling: 0

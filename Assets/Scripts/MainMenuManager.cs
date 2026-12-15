@@ -86,9 +86,9 @@ public class MainMenuManager : MonoBehaviour
     public void OpenQuitMenu() => SwitchMenuState(MenuState.QuitConfirmation);
     public void CloseQuitMenu() => SwitchMenuState(MenuState.MainMenu);
 
-    public void PlayGame() => SceneManager.LoadScene("Game");
-    public void ToMainMenu() => SceneManager.LoadScene("MainMenu");
-    public void RestartLevel() => SceneManager.LoadScene("Game");
+    public void PlayGame() => SceneManager.LoadScene("GameScene");
+    public void ToMainMenu() => SceneManager.LoadScene("MainMenuScene");
+    public void RestartLevel() => SceneManager.LoadScene("GameScene");
     public void QuitGame() => Application.Quit();
 
     public void ResetHighScore()
