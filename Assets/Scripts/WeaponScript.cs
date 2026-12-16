@@ -10,6 +10,7 @@ public class WeaponScript : MonoBehaviour
     [SerializeField] private int weaponRange = 30;
     [SerializeField] private int weaponTravelSpeed = 5;
     [SerializeField] private float attackCooldown = 0.5f;
+    [SerializeField] private float timeTillDestroy = 5f;
 
     private float nextAttackTime = 0f;
     private Vector3 localStartPosition;
@@ -51,6 +52,8 @@ public class WeaponScript : MonoBehaviour
         fireDirection = (player != null) ? player.LastMoveDirection : Vector2.right;
         isFiring = true;
         nextAttackTime = Time.time + attackCooldown;
+
+        Destroy(gameObject, timeTillDestroy);
     }
 
     // Call this when hitting an enemy for example via trigger collider or attack hitbox.
@@ -105,5 +108,7 @@ public class WeaponScript : MonoBehaviour
         fireDirection = direction;
         fireOrigin = transform.position;
         isFiring = true;
+
+        Destroy(gameObject, timeTillDestroy);
     }
 }
