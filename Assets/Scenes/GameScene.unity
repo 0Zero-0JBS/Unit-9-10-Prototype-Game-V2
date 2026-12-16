@@ -131,7 +131,6 @@ GameObject:
   - component: {fileID: 28272029}
   - component: {fileID: 28272035}
   - component: {fileID: 28272034}
-  - component: {fileID: 28272033}
   - component: {fileID: 28272036}
   - component: {fileID: 28272037}
   m_Layer: 6
@@ -217,36 +216,6 @@ Transform:
   - {fileID: 299259781}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &28272033
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 28272028}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
-  m_Actions: {fileID: -944628639613478452, guid: fca7fb1d17c2e5c4a8ede1076a4cfa49, type: 3}
-  m_NotificationBehavior: 0
-  m_UIInputModule: {fileID: 435386588}
-  m_DeviceLostEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  m_DeviceRegainedEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  m_ControlsChangedEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  m_ActionEvents: []
-  m_NeverAutoSwitchControlSchemes: 0
-  m_DefaultControlScheme: 
-  m_DefaultActionMap: Player
-  m_SplitScreenIndex: -1
-  m_Camera: {fileID: 519420031}
 --- !u!114 &28272034
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -276,9 +245,9 @@ MonoBehaviour:
   dashDuration: 0.2
   dashCooldown: 1
   isDashing: 0
-  moveActionToUse: {fileID: -6748867679421015700, guid: fca7fb1d17c2e5c4a8ede1076a4cfa49, type: 3}
-  attackActionToUse: {fileID: 2137584653870953308, guid: fca7fb1d17c2e5c4a8ede1076a4cfa49, type: 3}
-  dashActionToUse: {fileID: 3291300268188287312, guid: fca7fb1d17c2e5c4a8ede1076a4cfa49, type: 3}
+  moveActionToUse: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  attackActionToUse: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  dashActionToUse: {fileID: 8427161393248245805, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   stickSpeed: 10
   spriteRenderer: {fileID: 28272029}
   anim: {fileID: 28272035}
@@ -292,7 +261,7 @@ Animator:
   m_GameObject: {fileID: 28272028}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 96059a32022c1da409e8c4df7d75e2c0, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -2392,7 +2361,7 @@ MonoBehaviour:
   m_XRTrackingOrigin: {fileID: 0}
   m_ActionsAsset: {fileID: -944628639613478452, guid: fca7fb1d17c2e5c4a8ede1076a4cfa49, type: 3}
   m_PointAction: {fileID: 0}
-  m_MoveAction: {fileID: -6748867679421015700, guid: fca7fb1d17c2e5c4a8ede1076a4cfa49, type: 3}
+  m_MoveAction: {fileID: 2060550830}
   m_SubmitAction: {fileID: 0}
   m_CancelAction: {fileID: 0}
   m_LeftClickAction: {fileID: 0}
@@ -8403,7 +8372,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e9d677f1681015749b15c436eec6d880, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.OnScreen.OnScreenStick
-  m_MovementRange: 80
+  m_MovementRange: 50
   m_DynamicOriginRange: 100
   m_ControlPath: <Gamepad>/leftStick
   m_Behaviour: 0
@@ -9755,6 +9724,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2058072575}
   m_CullTransparentMesh: 1
+--- !u!114 &2060550830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
+  m_Name: Player/Move
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
+  m_Asset: {fileID: -944628639613478452, guid: fca7fb1d17c2e5c4a8ede1076a4cfa49, type: 3}
+  m_ActionId: 000dbfc0-b4f9-44be-9288-4fabfa37cc87
 --- !u!1 &2064855459
 GameObject:
   m_ObjectHideFlags: 0

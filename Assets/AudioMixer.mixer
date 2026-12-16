@@ -85,9 +85,9 @@ AudioMixerController:
   - guid: 855b3ad0c186bf547ae59653e4343c24
     name: Master
   - guid: aadc405db8a9b9241b20f83026b6f7e2
-    name: Music
+    name: MusicVol
   - guid: 2671a3f63823e884c8ddf3517600cea4
-    name: SFX
+    name: SFXVol
   m_AudioMixerGroupViews:
   - guids:
     - abe24365b98a16146811d33d3edf026d

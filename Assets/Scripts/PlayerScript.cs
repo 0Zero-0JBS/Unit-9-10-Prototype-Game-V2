@@ -63,7 +63,7 @@ public class PlayerScript : MonoBehaviour
         }
             
         currentHealth = maxHealth;
-        spawnPosition = transform.position;
+        spawnPosition = Vector3.zero;
 
         if (healthBarSlider != null)
         {
