@@ -228,7 +228,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb41bfcd55478614ba1acde10322c823, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerScript
-  movementSpeed: 10
+  movementSpeed: 2.72
   maxHealth: 100
   lives: 3
   invulnerabilityTime: 1
