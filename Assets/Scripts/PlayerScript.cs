@@ -107,14 +107,14 @@ public class PlayerScript : MonoBehaviour
             
         if (attackActionToUse != null)
         {
-            attackActionToUse.action.performed -= OnAttack;
             attackActionToUse.action.Disable();
+            attackActionToUse.action.performed -= OnAttack;
         }
 
         if (dashActionToUse != null)
         {
-            dashActionToUse.action.performed -= OnDash;
             dashActionToUse.action.Disable();
+            dashActionToUse.action.performed -= OnDash;
         }
     }
 
